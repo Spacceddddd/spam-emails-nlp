@@ -1,0 +1,9 @@
+# Spam Email Classifier - Project Citation
+
+@software{jojot_spam_classifier_2026,
+  title = {Spam Email Classifier},
+  author = {JojoT},
+  year = {2026},
+  url = {https://github.com/YOUR-USERNAME/spam-emails-classifier},
+  version = {1.0.0}
+}
